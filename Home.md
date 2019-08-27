@@ -4,9 +4,9 @@
   ## Configurations: None
   ## Features: MapReduce, HDFS
   ## Question 1:
-     - Inputs: 
-     - Output:
-    ![image for output 1](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/icp_2/assets/output_1.png)
+     Inputs: 
+     Output:
+  ![image for output 1](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/icp_2/assets/output_1.png)
   ## Question 2:
      - Inputs:
      - Output:
