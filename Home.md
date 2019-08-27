@@ -10,7 +10,7 @@
 ### Question 2:
 ## Inputs:
 ## Output:
-![image for output 2](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/mastericp_2/assets/output_2.png)
+![image for output 2](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/icp_2/assets/output_2.png)
   ## Limitations:
   ## References:
   ## Contributions:
