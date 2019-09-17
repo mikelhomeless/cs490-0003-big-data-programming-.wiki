@@ -54,3 +54,7 @@ Result:
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/icp_4/3_iv_result.png)
 
 In order to get the data, we had to do a join between ratings and movies tables. We reuse the alias for AVG(r.rating) in the order by clause to sort the values by the average value. Desc defines that we want to sort in descending order
+
+## References
+http://www.slideshare.net/cloudera/hw09-hadoop-development-at-facebook-hive-and-hdfs
+https://www.ukdataservice.ac.uk/media/604456/hiveworkshoppractical.pdf
