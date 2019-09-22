@@ -26,11 +26,20 @@ exporting data from hive to mysql
 the data on mysql
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/icp_5/screenshots/task%202/Screen%20Shot%202019-09-21%20at%2011.51.05%20AM.png)
 
-## Task 2
+## Task 3
 ### Inputs
+creating a dividends table on hive
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/icp_5/screenshots/task%203/Screen%20Shot%202019-09-21%20at%2012.26.50%20PM.png)
 
-### Outputs
+exporting from hive over to mysql
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/icp_5/screenshots/task%203/Screen%20Shot%202019-09-21%20at%2012.29.10%20PM.png)
 
-### Limitations
+Queries on the data in mysql
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/icp_5/screenshots/task%203/Screen%20Shot%202019-09-21%20at%2012.32.18%20PM.png)
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/icp_5/screenshots/task%203/Screen%20Shot%202019-09-21%20at%2012.36.10%20PM.png)
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/icp_5/screenshots/task%203/Screen%20Shot%202019-09-21%20at%2012.38.37%20PM.png)
 
 ### References
+http://sqoop.apache.org/
+https://www.tutorialspoint.com/sqoop/index.htm
+https://hortonworks.com/apache/sqoop/#section_1
