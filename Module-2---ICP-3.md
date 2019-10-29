@@ -42,13 +42,13 @@ There wasn't much to this one, just collect the dataframe and then index the 13t
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_3/assests/Screen%20Shot%202019-10-28%20at%208.10.18%20PM.png)
 
 ## Output and Source code
-source code [here](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_1/WordCount/src/main/scala/AddedFilter.scala).
+source code [here](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_3/src/main/scala/icp_3.scala).
 
-
-Output files [here](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/tree/master/module-2/icp_1/WordCount/saved) notice there's no words with less than one letter in the file
 
 ## Limitations:
 Very limited knowledge of scala
 
 ## References:
 spark-project.org/documentation
+https://spark.apache.org/docs/1.6.3/api/java/org/apache/spark/sql/DataFrame.html
+https://spark.apache.org/docs/2.2.0/sql-programming-guide.html
