@@ -15,7 +15,7 @@ For question 1, we used the sqlContext to read in the file. We had to add in the
 
 ### 1.2
 Because dataframes already provide write functionality, we just wrote to the file that way
-[output file](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_3/replacement.csv/part-00000-2583d9c2-3133-4405-b35a-8fa744400700-c000.csv)
+[output file](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_3/replacement.csv/part-00000-a0df4aff-63e6-4141-90c2-de9a32635e72-c000.csv)
 
 ### 1.3
 to determine if there are duplicates, we can use the built-in `dropDuplicates` function on the dataframe. if the count of this dataset is less than the original, then we know that duplicates exist.
