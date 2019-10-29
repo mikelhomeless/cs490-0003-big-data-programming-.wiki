@@ -31,9 +31,15 @@ we used the `groupBy` method on the dataframe in order to group rows
 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_3/assests/q5.png)
 ## Question 2
+### 2.1
+Here we used sql queries to group by country and get the counts of people in them
+the second query we do a count of the number of people that live in each state
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_3/assests/q2.1.png)
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_3/assests/Screen%20Shot%202019-10-28%20at%208.13.15%20PM.png)
 
-
-
+### 2.2
+There wasn't much to this one, just collect the dataframe and then index the 13th row (12)
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_3/assests/Screen%20Shot%202019-10-28%20at%208.10.18%20PM.png)
 
 ## Output and Source code
 source code [here](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_1/WordCount/src/main/scala/AddedFilter.scala).
