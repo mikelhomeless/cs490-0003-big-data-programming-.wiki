@@ -4,6 +4,7 @@
 - Task: Stream text from a file
 - Configurations: none
 - Features: Socket stream
+[Code here](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/tree/master/module-2/icp_4/src/main/scala)
 
 ## Question 1
 ## inputs
