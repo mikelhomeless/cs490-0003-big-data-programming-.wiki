@@ -39,7 +39,3 @@ printing out-degree
 a Search was done to locate all cells with a bidirectional path (a to b, then b back to a)
 - motif data
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_5/screenshots/Screen%20Shot%202019-11-11%20at%208.07.03%20PM.png)
-
-## References:
-https://spark.apache.org/docs/2.2.0/streaming-programming-guide.html
-https://www.edureka.co/blog/spark-streaming/
