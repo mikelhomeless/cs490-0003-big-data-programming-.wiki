@@ -22,3 +22,13 @@ Calling the 'ShortestPaths' function allowed us to locate shortest paths between
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_6/screenshots/Question%203.png)
 
 ## Question 4
+Reduced the number of iterations on this one down to 2 since higher values took too long on my computer. Using the pageRank functionality of a graph, I was able to print out the page ranks for each vertex, and a weight for each edge
+
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_6/screenshots/Question%204%20p1.png)
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/icp_6/screenshots/Question%204%20p2.png)
+
+## Question 5
+Writing a graph to a file is fairly straightforward as you only have to call `.write.parquet` on both vertices and edges of the graph
+
+(Vertex output)[https://github.com/mikelhomeless/cs490-0003-big-data-programming-/tree/master/module-2/icp_6/graphVerticies]
+(Edge output)[https://github.com/mikelhomeless/cs490-0003-big-data-programming-/tree/master/module-2/icp_6/graphedges]
