@@ -14,10 +14,11 @@ Video:
 ***
 ## Introduction 
 # Question 1
-Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark.
+Implement a MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark.
 ## Approach
-
+The first thing we did was Import the needed packages. We then Define a Mapper class which will create our key-value list of friends. The key is the user and their first friend and the value is the rest of their friends. Next, we define our Reducer class which will find our common friends. This checks to see if the key is in the Friends value. We then read the data in and send it through a flatmapper with our Mapper class as the parameter. Then We pass that data into a reduceByKey with our Reducer as the parameter. We then save the result to a text file. 
 ## Workflow 
+
 ### Mapper Class 
 ### Reducer Class 
 ### Final output  
