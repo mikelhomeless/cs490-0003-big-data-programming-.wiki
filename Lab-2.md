@@ -76,13 +76,16 @@ We used the world cup matches Data set.
 # Question 3
 Perform Word-Count on Twitter Streaming Data using Spark.
 ## Approach
+We first import all the necessary things. Then we set up our streaming context. From there we create a twitter stream. We then read in each tweet and do a word count on it outputting the result. 
 ## Workflow 
-### Mapper Class 
-### Reducer Class 
-### Final output  
+We first turn logging off to clean up our output. Then we create our spark config and then create a streaming context. Next, we hook that into twitter using their API and our Personal Oath Key. We then save each tweet and then do a word count on it. The wordcount algorithm we used was from our past assignments. We then print our count and save our results. 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/wordcount/Screen%20Shot%202019-12-01%20at%205.01.35%20PM.png)
 ## Data Set 
+The data set we used for this one was Micheal's twitter. We removed the keys from our repo because he'd rather not have those in the open.  
 ## Evaluation 
+Spark can do some very high-level things with minimal setup and coding. Our wordcount on a twitter stream shows how powerful it can be. While a wordcount only tells you very little if the same application was applied with a natural language processing model then more can be done. Spark provides the platform to do this and run very efficiently. We only ran this locally but if we had a bigger cluster spark can easily scale and would be even more effective. 
 ## Conclusion 
+Our wordcount application on a twitter stream demonstrates the power of spark and how it can be applied to more useful use cases. Spark is a good platform to use and runs efficiently. 
 ***
 
 # References 
