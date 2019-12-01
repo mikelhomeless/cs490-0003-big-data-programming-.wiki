@@ -13,3 +13,42 @@ Source Code: [Here]()
 Video:  
 ***
 ## Introduction 
+# Question 1
+## Approach
+## Workflow 
+### Mapper Class 
+### Reducer Class 
+### Final output  
+## Data Set 
+## Evaluation 
+## Conclusion 
+***
+## Introduction 
+# Question 2
+## Approach
+## Workflow 
+### Mapper Class 
+### Reducer Class 
+### Final output  
+## Data Set 
+## Evaluation 
+## Conclusion 
+***
+## Introduction 
+# Question 3
+## Approach
+## Workflow 
+### Mapper Class 
+### Reducer Class 
+### Final output  
+## Data Set 
+## Evaluation 
+## Conclusion 
+***
+
+
+# Contributions 
+ 
+Nathanael Goertzen did 
+Micheal Homer did 
+Connor Larson did 
