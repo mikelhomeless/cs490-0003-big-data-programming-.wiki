@@ -13,7 +13,7 @@ Source Code: [Here]()
 Video:  
 ***
 ## Introduction 
-This Lab deals with Using Spark to implement a Map Reduce Algorithm to find common Facebook Friends. Then to use spark to perform analytical Queries on a data set. Next was to do more queries but this time using spark.Sql. And the final part of the lab was to perform a word count on a live stream of Twitter tweets. 
+This Lab deals with Using Spark to implement a Map Reduce Algorithm to find common Facebook Friends. Then to use spark to perform analytical Queries on a data set. Next was to do more queries but this time using spark RDD. And the final part of the lab was to perform a word count on a live stream of Twitter tweets. 
 # Question 1
 Implement a MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark.
 ## Approach
@@ -43,14 +43,34 @@ This is our Diagram for our Code. It works just like Hadoop Except it uses spark
 # Question 2
 A. Create a Spark DataFrame using one of the datasets and try to use all different StructType.
 B. Perform   10   intuitive   questions   in   Dataset. 
-C. Perform  any  5  queries  in  Spark  RDD’s  and  Spark  Data  Frames.  Compare  the results.
+C. Perform any 5 queries in Spark RDD’s and Spark  Data  Frames.  Compare the results.
 ## Approach
+First, we created a spark data frame with the input file. Upon creation, we do all of our column renamings. We then cast our home and away team goals to ints for easier use later. Next, we perform 10 queries on the data. Then we create Spark RDD data frames and perform 5 more queries on the data. 
 ## Workflow 
-### Mapper Class 
-### Reducer Class 
-### Final output  
+The first thing we do is import everything that we will need. Then we read in the data set and in the process also rename all columns with spaces so that they can be worked with easier. We then Convert away and home team goals to be ints for easier use later. Finally, we print the schema out to show our results. 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.25.01%20PM.png)
+### Query 1 
+Our first Query returns all the matches played in 1958 using the filter.
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.25.08%20PM.png)
+### Query 2
+The next Query also uses a filter but this time returns all of the Final matches. 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.25.14%20PM.png)
+### Query 3 
+The next query returns the total number of Games that the US has played in. 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.25.21%20PM.png)
+### Query 4 
+The next Query gives a general description of attendance at all final games. It returns the count, Mean, Standard deviation, min, and max. 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.25.26%20PM.png)
+### Query 5 
+This query returns the sum of home teams' goals grouped by the stadium and sorted by the number of goals.
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.25.33%20PM.png)
+
+
 ## Data Set 
+We used the world cup matches Data set. 
+[Data Set](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/WorldCupMatches.csv)
 ## Evaluation 
+
 ## Conclusion 
 ***
 # Question 3
