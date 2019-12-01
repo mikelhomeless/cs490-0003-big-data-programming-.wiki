@@ -67,28 +67,48 @@ This query returns the sum of home teams' goals grouped by the stadium and sorte
 
 ### Query 6
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.36.54%20PM.png)
+OutPut 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/1.png)
 ### Query 7
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.36.58%20PM.png)
+OutPut 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/2.png)
 ### Query 8
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.02%20PM.png)
+OutPut 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/3.png)
 ### Query 9
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.07%20PM.png)
+OutPut 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/4.png)
 ### Query 10 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.10%20PM.png)
+OutPut 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/5.png)
 
 ### RDD Data Frame Creation 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.36.46%20PM.png)
 
 ### Query 1
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.22%20PM.png)
+OutPut 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/6.png)
 ### Query 2
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.27%20PM.png)
+OutPut 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/7.png)
 ### Query 3
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.32%20PM.png)
+OutPut 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/8.png)
 ### Query 4
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.36%20PM.png)
+OutPut 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/9.png)
 ### Query 5
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.41%20PM.png)
+OutPut 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/10.png)
 
 ## Data Set 
 We used the world cup Data set. 
