@@ -17,13 +17,16 @@ This Lab deals with Using Spark to implement a Map Reduce Algorithm to find comm
 # Question 1
 Implement a MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark.
 ## Approach
-The first thing we did was Import the needed packages. We then Define a Mapper class which will create our key-value list of friends. The key is the user and their first friend and the value is the rest of their friends. Next, we define our Reducer class which will find our common friends. This checks to see if the key is in the Friends value. We then read the data in and send it through a flatmapper with our Mapper class as the parameter. Then We pass that data into a reduceByKey with our Reducer as the parameter. We then save the result to a text file. 
+The first thing we did was Import the needed packages. We then Define a Mapper function which will create our key-value list of friends. The key is the user and their first friend and the value is the rest of their friends. Next, we define our Reducer function which will find our common friends. This checks to see if the key is in the Friends value. We then read the data in and send it through a flatmapper with our Mapper function as the parameter. Then We pass that data into a reduceByKey with our Reducer as the parameter. We then save the result to a text file. 
 ## Workflow 
-### Mapper Class 
+First, we define our Mapper function which splits the line based on space and stores the two values into a user and friend variable. From here we create our key-value pair. The key is the User and then their first friend. We remove the first friend from the friend's list. The value is the rest of the friends in the list. 
+### Mapper function 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.41.10%20PM.png)
-### Reducer Class 
+### Reducer function 
+Our Reducer function takes key and checks to see if that key is in the list of friends. If it is then it is returned. 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.23.23%20PM.png)
 ### Main 
+This is where our code is all run. We first read in the data from a text file. We then Map it with a flat mapper and our function. From here we Reduce by key using our reducer function. And finally, we collect output the result to a text file. 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.23.50%20PM.png)
 ### Final output  
 Our Final Result We printed to a text file and is linked below. 
@@ -38,7 +41,7 @@ This is our Diagram for our Code. It works just like Hadoop Except it uses spark
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%2011.26.57%20PM.png) 
 ***
 # Question 2
-A. Create  a  Spark  DataFrame  using  one  of  datasetsandtry  to  use  all  different StructType.
+A. Create a Spark DataFrame using one of the datasets and try to use all different StructType.
 B. Perform   10   intuitive   questions   in   Dataset. 
 C. Perform  any  5  queries  in  Spark  RDD’s  and  Spark  Data  Frames.  Compare  the results.
 ## Approach
