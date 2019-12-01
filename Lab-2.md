@@ -20,11 +20,11 @@ Implement a MapReduce algorithm for finding Facebook common friends problem and 
 The first thing we did was Import the needed packages. We then Define a Mapper class which will create our key-value list of friends. The key is the user and their first friend and the value is the rest of their friends. Next, we define our Reducer class which will find our common friends. This checks to see if the key is in the Friends value. We then read the data in and send it through a flatmapper with our Mapper class as the parameter. Then We pass that data into a reduceByKey with our Reducer as the parameter. We then save the result to a text file. 
 ## Workflow 
 ### Mapper Class 
-![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.25.33%20PM.png)
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.41.10%20PM.png)
 ### Reducer Class 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.23.23%20PM.png)
-![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.23.43%20PM.png)
-
+### Main 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.23.50%20PM.png)
 ### Final output  
 Our Final Result We printed to a text file and is linked below. 
 [Output](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/tree/master/module-2/Lab2/Facebook%20Friends/commonFriends)
