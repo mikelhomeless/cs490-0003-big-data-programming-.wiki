@@ -9,7 +9,7 @@ Class ID: 9
 Member 3: Connor Larson
 Class ID: 17
 ***
-Source Code: [Here]() 
+Source Code: [Here](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/tree/master/module-2/Lab2) 
 Video:  
 ***
 ## Introduction 
@@ -32,7 +32,7 @@ This is where our code is all run. We first read in the data from a text file. W
 Our Final Result We printed to a text file and is linked below. 
 [Output](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/tree/master/module-2/Lab2/Facebook%20Friends/commonFriends)
 ## Data Set 
-The Data Set we used was provided for use on the Lab handout. It was a list of users and their friends represented with numbers. It is linked below. 
+The Data Set we used was provided for use on the lab handout. It was a list of users and their friends represented with numbers. It is linked below. 
 [Data Set](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/facebook_combined.txt)
 ## Evaluation 
 Spark is another very efficient tool that can find common facebook friends quickly. It also can be run locally with minimal setup as opposed to Hadoop which needs either a VM or complex setup. 
@@ -64,11 +64,34 @@ The next Query gives a general description of attendance at all final games. It 
 ### Query 5 
 This query returns the sum of home teams' goals grouped by the stadium and sorted by the number of goals.
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.25.33%20PM.png)
+### Query 6
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.36.46%20PM.png)
+### Query 7
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.36.54%20PM.png)
+### Query 8
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.36.58%20PM.png)
+### Query 9
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.02%20PM.png)
+### Query 10
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.07%20PM.png)
+### RDD Data Frame Creation 
+### Query 1
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.10%20PM.png)
+### Query 2
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.22%20PM.png)
+### Query 3
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.27%20PM.png)
+### Query 4
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.32%20PM.png)
+### Query 5
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.36%20PM.png)
 
-
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.41%20PM.png)
 ## Data Set 
-We used the world cup matches Data set. 
-[Data Set](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/WorldCupMatches.csv)
+We used the world cup Data set. 
+[Data Set1](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Spark-WordCount/WorldCupMatches.csv)
+[Data Set2](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Spark-WordCount/WorldCupPlayers.csv)
+[Data Set3](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Spark-WordCount/WorldCups.csv)
 ## Evaluation 
 
 ## Conclusion 
