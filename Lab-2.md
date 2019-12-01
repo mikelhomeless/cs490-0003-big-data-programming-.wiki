@@ -42,7 +42,9 @@ This is our Diagram for our Code. It works just like Hadoop Except it uses spark
 ***
 # Question 2
 A. Create a Spark DataFrame using one of the datasets and try to use all different StructType.
+
 B. Perform   10   intuitive   questions   in   Dataset. 
+
 C. Perform any 5 queries in Spark RDD’s and Spark  Data  Frames.  Compare the results.
 ## Approach
 First, we created a spark data frame with the input file. Upon creation, we do all of our column renamings. We then cast our home and away team goals to ints for easier use later. Next, we perform 10 queries on the data. Then we create Spark RDD data frames and perform 5 more queries on the data. 
@@ -66,46 +68,57 @@ This query returns the sum of home teams' goals grouped by the stadium and sorte
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.25.33%20PM.png)
 
 ### Query 6
+This Query Returns all the game where winconditions are not blank and then orders them by date
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.36.54%20PM.png)
 OutPut 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/1.png)
 ### Query 7
+This query returns all the final stage games where the home team won by 1 Goal difference. 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.36.58%20PM.png)
 OutPut 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/2.png)
 ### Query 8
+This Query returns all the highest scoring matches ordered by date. 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.02%20PM.png)
 OutPut 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/3.png)
 ### Query 9
+This query gives the aver home and away team scores. 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.07%20PM.png)
 OutPut 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/4.png)
 ### Query 10 
+This query shows all games that went into over time. 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.10%20PM.png)
 OutPut 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/5.png)
 
-### RDD Data Frame Creation 
+### RDD Data Frame Creation
+This is where we create our Spark Rdd Dataframes. Like before we rename the columns on load.
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.36.46%20PM.png)
 
 ### Query 1
+This 2 part Query gives us all the games that were upsets. 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.22%20PM.png)
 OutPut 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/6.png)
 ### Query 2
+This query uses joins from out last query and from the world cup winners gives the games won and were upsets. 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.27%20PM.png)
 OutPut 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/7.png)
 ### Query 3
+This gives the max attendance grouped by year. 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.32%20PM.png)
 OutPut 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/8.png)
 ### Query 4
+This gets the counts of games that each referee has been apart of.
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.36%20PM.png)
 OutPut 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/9.png)
 ### Query 5
+This Query gives all the players who played in a final world cup game. 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/Screen%20Shot%202019-12-01%20at%205.37.41%20PM.png)
 OutPut 
 ![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/screenshots/worldcup/10.png)
