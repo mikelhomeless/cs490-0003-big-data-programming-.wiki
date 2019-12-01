@@ -13,21 +13,30 @@ Source Code: [Here]()
 Video:  
 ***
 ## Introduction 
+This Lab deals with Using Spark to implement a Map Reduce Algorithm to find common Facebook Friends. Then to use spark to perform analytical Queries on a data set. Next was to do more queries but this time using spark.Sql. And the final part of the lab was to perform a word count on a live stream of Twitter tweets. 
 # Question 1
 Implement a MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark.
 ## Approach
 The first thing we did was Import the needed packages. We then Define a Mapper class which will create our key-value list of friends. The key is the user and their first friend and the value is the rest of their friends. Next, we define our Reducer class which will find our common friends. This checks to see if the key is in the Friends value. We then read the data in and send it through a flatmapper with our Mapper class as the parameter. Then We pass that data into a reduceByKey with our Reducer as the parameter. We then save the result to a text file. 
 ## Workflow 
-
 ### Mapper Class 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.25.33%20PM.png)
 ### Reducer Class 
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.23.23%20PM.png)
+![](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/Documentation%20/Screen%20Shot%202019-12-01%20at%203.23.43%20PM.png)
+
 ### Final output  
+Our Final Result We printed to a text file and is linked below. 
+[Output](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/tree/master/module-2/Lab2/Facebook%20Friends/commonFriends)
 ## Data Set 
+The Data Set we used was provided for use on the Lab handout. It was a list of users and their friends represented with numbers. It is linked below. 
+[Data Set](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Facebook%20Friends/facebook_combined.txt)
 ## Evaluation 
+Spark is another very efficient tool that can find common facebook friends quickly. It also can be run locally with minimal setup as opposed to Hadoop which needs either a VM or complex setup. 
 ## Conclusion 
+This is our Diagram for our Code. It works just like Hadoop Except it uses spark instead. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%2011.26.57%20PM.png) 
 ***
-## Introduction 
 # Question 2
 A. Create  a  Spark  DataFrame  using  one  of  datasetsandtry  to  use  all  different StructType.
 B. Perform   10   intuitive   questions   in   Dataset. 
@@ -41,7 +50,6 @@ C. Perform  any  5  queries  in  Spark  RDD’s  and  Spark  Data  Frames.  Comp
 ## Evaluation 
 ## Conclusion 
 ***
-## Introduction 
 # Question 3
 Perform Word-Count on Twitter Streaming Data using Spark.
 ## Approach
