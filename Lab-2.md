@@ -158,6 +158,6 @@ Our wordcount application on a twitter stream demonstrates the power of spark an
 # Contributions 
 Nathanael Goertzen made the video and did 5 queries on from number 2. 
 
-Micheal Homer did the Twitter streaming question and 5 queries. Also created the repo for the lab and organized the files.
+Michael Homer did the Twitter streaming question and 5 queries. Also created the repo for the lab and organized the files.
 
 Connor Larson wrote the report and did question 1 and then 5 queries from number 2. 
