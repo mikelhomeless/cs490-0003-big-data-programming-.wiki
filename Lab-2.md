@@ -1,6 +1,6 @@
 Team ID: 2
 
-Member 1: Micheal Homer
+Member 1: Michael Homer
 Class ID: 10
 
 Member 2: Nathanael Goertzen
@@ -10,7 +10,7 @@ Member 3: Connor Larson
 Class ID: 17
 ***
 Source Code: [Here](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/tree/master/module-2/Lab2) 
-Video:  
+Video:  https://youtu.be/KyQ301O0u4I
 ***
 ## Introduction 
 This Lab deals with Using Spark to implement a Map Reduce Algorithm to find common Facebook Friends. Then to use spark to perform analytical Queries on a data set. Next was to do more queries but this time using spark RDD. And the final part of the lab was to perform a word count on a live stream of Twitter tweets. 
