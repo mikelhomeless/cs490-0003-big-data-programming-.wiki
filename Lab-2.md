@@ -129,8 +129,9 @@ We used the world cup Data set.
 [Data Set2](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Spark-WordCount/WorldCupPlayers.csv)
 [Data Set3](https://github.com/mikelhomeless/cs490-0003-big-data-programming-/blob/master/module-2/Lab2/Spark-WordCount/WorldCups.csv)
 ## Evaluation 
-
+Overall both methods are good methods for querying large data sets in a timely and efficient manner. The RDD Data frame is definitely better than the spark one as it formats the data in a much cleaner fashion that is easier to read. The use of these RDD data frames allows a user to do analytics on very large data sets. 
 ## Conclusion 
+If I had to choose which method to query data I would use the RDD as it formats the results much cleaner. Both methods do return correct answers though and will work to get the job done. 
 ***
 # Question 3
 Perform Word-Count on Twitter Streaming Data using Spark.
@@ -155,7 +156,6 @@ Our wordcount application on a twitter stream demonstrates the power of spark an
 [Link 2](https://github.com/stefanobaghino/spark-twitter-stream-example)
 
 # Contributions 
- 
-Nathanael Goertzen did 
-Micheal Homer did 
-Connor Larson did 
+Nathanael Goertzen made the video and did 5 queries on from number 2. 
+Micheal Homer did the Twitter streaming question and 5 queries. Also created the repo for the lab and organized the files.
+Connor Larson wrote the report and did question 1 and then 5 queries from number 2. 
